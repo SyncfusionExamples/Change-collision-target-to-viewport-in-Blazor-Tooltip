@@ -4,8 +4,7 @@ This sample explains about how to change the collision target to viewport in Bla
 
 ## Prerequisites
 
-* [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) or later
-* Visual Studio 2022 version 17.14 or later, or Visual Studio Code with the C# Dev Kit extension
+* Visual Studio 2022
 
 ## How to run the project
 
